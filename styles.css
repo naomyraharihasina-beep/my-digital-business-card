@@ -1,0 +1,29 @@
+body {
+    margin: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.avatar {
+    width: 250px;
+    height: 200px;
+    border-radius: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.1);
+}
+
+.card {
+    width: 600px;
+    height: 200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #0096c7;
+    color: #2b2839;
+    border: 6px solid #ffb703;  
+    border-radius: 4rem;   
+}
